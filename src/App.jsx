@@ -3,7 +3,7 @@
 
 import React, { Suspense, useState } from 'react';
 import {
-  BrowserRouter,
+  HashRouter as BrowserRouter,
   Routes,
   Route,
   Navigate,
